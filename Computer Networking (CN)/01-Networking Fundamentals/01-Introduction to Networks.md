@@ -168,7 +168,7 @@ Modern applications can combine both approaches. For example, a P2P application 
 
 ## 1.7 What is data transmission?
 
-Definition: Data transmission is the process of transferring information from one device to another through a communication medium.
+**Definition**: Data transmission is the process of transferring information from one device to another through a communication medium.
 
 Data can be transmitted using electrical signals, light signals or electromagnetic radio waves.
 
@@ -179,14 +179,13 @@ Two basic transmission modes are:
 - Half-duplex: Both devices can transmit, but not simultaneously. Example: a walkie-talkie.
     
 - Full-duplex: Both devices can transmit simultaneously. Example: a telephone conversation.
-    
 
 Note that these are communication modes, not network types. They describe how information flows between communicating endpoints.
 
 
 ## 1.8 What is a packet?
 
-Definition: A packet is a formatted unit of data carried by a network-layer protocol, such as IP, across a network.
+**Definition**: A packet is a formatted unit of data carried by a network-layer protocol, such as IP, across a network.
 
 When you send a large amount of information over a network, it may be divided into smaller units for transmission. At the network layer, those units are called packets.
 
