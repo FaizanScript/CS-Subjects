@@ -138,7 +138,7 @@ Uses a larger core and supports multiple propagation modes.
     
 - Requires specialised equipment and handling.
     
-- Physical damage or poor connections can disrupt transmissio
+- Physical damage or poor connections can disrupt transmission
 
 
 ## **2. Unguided Transmission Media**
