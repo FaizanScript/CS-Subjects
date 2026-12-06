@@ -9,35 +9,35 @@ For example, imagine five computers in a college lab. They could all connect to 
 
 ### Why is network topology important?
 
-- Performance: The arrangement can affect data flow, congestion and communication efficiency.
+- **Performance**: The arrangement can affect data flow, congestion and communication efficiency.
     
-- Reliability: It influences how failures affect the network.
+- **Reliability**: It influences how failures affect the network.
     
-- Scalability: It affects how easily new devices can be added.
+- **Scalability**: It affects how easily new devices can be added.
     
-- Cost: Different arrangements require different amounts of cabling and equipment.
+- **Cost**: Different arrangements require different amounts of cabling and equipment.
     
-- Maintenance: It affects how easily faults can be identified and fixed.
+- **Maintenance**: It affects how easily faults can be identified and fixed.
 
 
 ## 3.2 Types of network topology
 
 Network topology is commonly studied in two forms.
 
-1. Physical topology: The actual physical arrangement of devices, cables and connections.
+1. **Physical topology:** The actual physical arrangement of devices, cables and connections.
 
-2. Logical topology: The way data flows between devices, regardless of the exact physical arrangement.
+2. **Logical topology:** The way data flows between devices, regardless of the exact physical arrangement.
 
 For example, a network's physical wiring and its logical communication pattern do not always have to be the same.
 
-Keep this distinction in mind: physical topology describes how things are connected; logical topology describes how communication occurs.
+**Keep this distinction in mind:** physical topology describes how things are connected; logical topology describes how communication occurs.
 
 
 ## 3.3 Bus topology
 
 ![Network Topologies (Bus, Star, Ring) Revision Notes — OCR GCSE | MasteryMind](https://images.openai.com/static-rsc-4/fzsGDasWVw4JeZBdVmH7g_az2UV8p-BydKzy4rsBwhMaTBnNDvdknZNe5inMp4yZecAPuQIw_oAz7gHiZ0xpzqHZalPP6mDxYdV3jimZ8rJPciZEIKrIOuCwzCOgRcndXoy-ezoQdmVDDk6WnT6GbRmJapMPCRXWpYnNMzYQZuI?purpose=inline)
 
-Conceptual diagram: devices share a common backbone cable.
+**Conceptual diagram:** devices share a common backbone cable.
 
 **Definition**: Bus topology is a network arrangement in which multiple devices connect to a single shared communication backbone.
 
@@ -71,7 +71,7 @@ Conceptual diagram: devices share a common backbone cable.
 
 Example: Traditional coaxial Ethernet networks used a physical bus arrangement.
 
-Important: Modern Ethernet LANs typically use switches rather than a shared coaxial bus.
+**Important**: Modern Ethernet LANs typically use switches rather than a shared coaxial bus.
 
 
 ## 3.4 Star topology
@@ -119,7 +119,7 @@ Interview point: A star network's central switch is a potential single point of 
 
 ![PPT - Understanding Computer Networks: Fundamental Concepts, Classifications, and Topologies PowerPoint Presentation - ID:2280570](https://images.openai.com/static-rsc-4/Q3reRJWdjrJ7VJNud0Pbn00BcHhAAnSpQuMtGimJ5ElbwOfgqsO80snnDLrE6LFo58Q5jnmrwz_ZbgtD8EDaXdJzjEYH4jChihXOY2X-kIAktBtXvX7oAIvDm1uzaU0QlAR0H-a94gefJN6m-PNkIdqfdoi5Y2hCPFTsUJ4geSQ?purpose=inline)
 
-Conceptual diagram: two or more topology arrangements combined into one network.
+**Conceptual diagram:** two or more topology arrangements combined into one network.
 
 **Definition**: Hybrid topology is a network arrangement that combines two or more different topology types.
 
@@ -193,7 +193,7 @@ Important: Not every ring uses token passing. Token passing is one access-contro
 
 ![Chapter 1  Introduction (Data Communication by Forouzan) | PPT](https://images.openai.com/static-rsc-4/EvH7PrpOzRjUWz2_gVA5txGkGgw8YnaJ1jlDOAI0Lfu1NUsER7rn--ScMem0LGi_ITpMhqiyJb5YU_fJBSNoFOTuwUvIpEO0pzJticknCos85heuoTmpKpsyC56hGDcXf2EVq70PVoH9GhHpOjpyea7kHSb874H3p-UPI8QHgVI?purpose=inline)
 
-Conceptual diagram: in a full mesh, every device connects directly to every other device.
+**Conceptual diagram:** in a full mesh, every device connects directly to every other device.
 
 **Definition**: Mesh topology is a network arrangement in which devices are interconnected through multiple links. In a full mesh, every device has a direct link to every other device.
 
@@ -232,7 +232,7 @@ Only selected devices have multiple direct connections. Not every pair of device
 
 Examples: Mesh arrangements are used in some wireless mesh networks, backbone networks and highly interconnected network designs.
 
-Interview point: Mesh provides redundancy, but redundancy does not happen automatically at the application level; the network must have suitable routing or failover mechanisms.
+**Interview point:** Mesh provides redundancy, but redundancy does not happen automatically at the application level; the network must have suitable routing or failover mechanisms.
 
 
 ## 3.7 Tree topology
@@ -271,7 +271,7 @@ Conceptual diagram: devices are organised into hierarchical levels.
 
 Example: A university network with a core switch connected to building-level switches, which then connect to laboratory computers.
 
-Interview point: A tree topology is hierarchical. It can be viewed as an extension of star-like arrangements connected through higher-level devices.
+**Interview point:** A tree topology is hierarchical. It can be viewed as an extension of star-like arrangements connected through higher-level devices.
 
 
 ## 3.9 Comparison of network topologies
