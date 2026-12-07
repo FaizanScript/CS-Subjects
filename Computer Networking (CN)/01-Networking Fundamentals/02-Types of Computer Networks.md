@@ -65,16 +65,15 @@ Examples:
 
 **Common** **technologies**: Ethernet and Wi-Fi.
 
-Advantages:
+**Advantages:**
 
 - High data-transfer rates are commonly achievable.
     
 - Resources such as printers and files can be shared.
     
 - A privately managed LAN can offer strong control over access and security.
-    
 
-Limitations:
+**Limitations:**
 
 - Coverage is limited compared with a WAN.
     
@@ -104,23 +103,20 @@ Examples:
 - A university connecting its library, laboratories, administration and hostels.
     
 - A hospital connecting different buildings and departments.
-    
 
-Advantages:
+**Advantages:**
 
 - Enables communication between multiple LANs.
     
 - Supports centralized network management.
     
 - Allows sharing of services across campus buildings.
-    
 
-Limitations:
+**Limitations:**
 
 - Requires planning, networking equipment and maintenance.
     
 - Larger deployments may involve significant installation costs.
-    
 
 **Key** **distinction**: A LAN may serve one building, while a campus network connects multiple LANs across a campus. Their physical coverage can overlap; these terms are descriptive categories, not rigid distance limits.
 
@@ -138,20 +134,18 @@ Examples:
 - A municipal network connecting government offices across a city.
     
 - A service provider's network connecting business locations across a metropolitan region.
-    
 
 Common technologies: Metro Ethernet and optical-fibre infrastructure.
 
-Advantages:
+**Advantages:**
 
 - Connects networks spread across a city.
     
 - Supports communication between geographically separated sites.
     
 - Can provide high-capacity connectivity.
-    
 
-Limitations:
+**Limitations:**
 
 - More complex than a typical small LAN.
     
@@ -173,27 +167,24 @@ Examples:
 - A company connecting offices in different countries.
     
 - The Internet, which interconnects networks worldwide.
-    
 
 Common technologies: Leased lines, provider networks, long-distance fibre links, cellular networks and satellite links.
 
-Advantages:
+**Advantages:**
 
 - Enables communication over long distances.
     
 - Connects geographically distributed offices and systems.
     
 - Supports centralised services across multiple locations.
-    
 
-Limitations:
+**Limitations:**
 
 - Can be more expensive and complex to operate.
     
 - Performance depends on the paths, providers and technologies involved.
     
 - Security and access controls are essential.
-    
 
 **Interview** **point**: The Internet is a global interconnection of networks, not simply one giant LAN or one centrally owned WAN. It is commonly described as a network of networks.
 

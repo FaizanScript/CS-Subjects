@@ -69,8 +69,7 @@ This is why DBMS separates the database into three levels.
 				Level 3
 			  Internal Level
 		Physical storage structure
-
-How is the data actually stored?
+	   How is the data actually stored?
 
 Simplified representation of the three levels and their mappings.
 
@@ -131,13 +130,13 @@ Important characteristics:
     
 - It helps provide customized access to information.
 
-Key point: External Level = What a particular user sees.
+**Key point: External Level = What a particular user sees.**
 
 #### B. Conceptual Level (Logical Level)
 
 The Conceptual Level describes the complete logical structure of the entire database.
 
-It defines:
+**It defines:**
 
 - What data is stored.
     
@@ -188,7 +187,7 @@ At the conceptual level, the database defines:
 
 The conceptual level doesn't concern itself with exactly where these records are stored on the disk.
 
-Important characteristics:
+**Important characteristics:**
 
 - Describes the complete logical structure.
     
@@ -200,7 +199,7 @@ Important characteristics:
     
 - Usually has one conceptual schema for the database.
 
-Key point: Conceptual Level = What data exists and how it is logically organized.
+**Key point: Conceptual Level = What data exists and how it is logically organized.**
 
 #### C. Internal Level (Physical Level)
 
@@ -234,7 +233,7 @@ A database might use a B-tree index to speed up searches using `student_id`.
 
 The internal level deals with the physical organization and access mechanisms behind that operation.
 
-Important characteristics:
+**Important characteristics:**
 
 - Lowest level of abstraction.
     
@@ -244,7 +243,7 @@ Important characteristics:
     
 - Hides storage implementation details from higher levels.
 
-Key point: Internal Level = How data is physically stored.
+**Key point: Internal Level = How data is physically stored.**
 
 
 ### 4. Complete comparison of the three levels
